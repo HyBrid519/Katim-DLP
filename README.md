@@ -1,4 +1,4 @@
-# Katim — Zero-Knowledge AI Data Loss Prevention (AI-DLP)
+# Katim | كاتم — Zero-Knowledge AI Data Loss Prevention (AI-DLP)
 
 > **On-Premise AI Firewall & Reversible Pseudonymization Engine Protecting Egyptian & MENA Enterprises from Shadow AI Data Leaks Under PDPL Law 151/2020**  
 > **Event:** Tech for Impact Hackathon (Egypt, Dec 6–10) · **Track:** Cybersecurity (AI-Powered DLP) · **University:** Sphinx University
