@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "katim"
+version = "0.1.0"
+description = "Katim — On-Premise Zero-Knowledge AI Data Loss Prevention (AI-DLP) for MENA Enterprises"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Abdelrhman Ahmed Zeyada" },
+    { name = "Ibrahim Mostafa Ibrahim" },
+    { name = "Mina Hany Mayez" },
+    { name = "Youssef Ashraf Lahzie" },
+]
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["tests"]
+addopts = "-ra -q"
